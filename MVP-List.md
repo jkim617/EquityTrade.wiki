@@ -1,7 +1,7 @@
 EquityTrade, inspired by Robinhood, is a commission-free investing web application. EquityTrade allows for users to begin investing in public equities in a hassle-free manner. Users are able to get realtime data on equity pricing, buy and sell equities, and customize/analyze their portfolio.
 
 
-## 1. Hosting on Heroku (9/21/2020, 1 day)
+## 1. Hosting on Heroku (9/21/2020)
 
 ## 2. New account creation, login, and guest/demo login (9/22/2020, 2 days)
 * Users can sign up, log in, and log out
@@ -22,5 +22,6 @@ EquityTrade, inspired by Robinhood, is a commission-free investing web applicati
 ## 6. Asset/Stock Search (10/01/2020, 2 days)
 * Users can search for stocks via company name/ticker
 
+## 7. Production README (10/03/2020, 0.5 days)
 
 
