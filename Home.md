@@ -1,4 +1,3 @@
-## Home
 Welcome to the EquityTrade wiki! 
 
 ## Design Documents
