@@ -17,7 +17,6 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null, unique      |
 | ticker      | string    | not null, unique      |
-| price       | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -25,8 +24,9 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary_key |
+| stock_id    | integer   | not null              |
 | user_id     | integer   | not null, indexed     |
+| num_shares  | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -36,8 +36,17 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary_key |
 | user_id     | integer   | not null, indexed     |
+| title       | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+## watchlist joins table
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| stock_id    | integer   | not null              |
+| watchlist_id| integer   | not null, indexed     |
+
 
 
 
