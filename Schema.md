@@ -9,17 +9,6 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-
-## stocks
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null, unique      |
-| ticker      | string    | not null, unique      |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
 ## portfolios
 
 | column name | data type | details               |
