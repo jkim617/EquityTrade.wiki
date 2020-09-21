@@ -25,3 +25,6 @@
 * PATCH /api/watchlists/:id - edit a watchlist
 * DESTROY /api/watchlists/:id - remove a watchlist
 
+## Transaction
+* GET /api/transactions/:id - returns information on single transaction
+* POST /api/watchlists - create a transaction
