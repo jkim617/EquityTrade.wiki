@@ -10,9 +10,6 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 
-## stocks
-* GET /api/stocks/:id - returns information on single stock
-
 ## portfolios
 * GET /api/portfolios/:id - returns information on single portfolio
 * POST /api/portfolios - create a portfolio
