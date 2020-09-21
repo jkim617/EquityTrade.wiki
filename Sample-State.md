@@ -6,6 +6,7 @@
         id: 1,
         username: "mark235",
         email: "mark@gmail.com"
+        stockId: 'AAPL'
       }
     },
 
@@ -30,7 +31,8 @@
         id: 1,
         user_id: 1
       }
-    }
+    },
+    
   }
 } 
 ```
